@@ -35,6 +35,5 @@ export function describeWeatherCode(code) {
 }
 
 export function getWeatherIcon(code) {
-  return WEATHER_CODES[code]?.icon ?? '🌤️'
-  // return WEATHER_CODES[code]?.icon ?? '🌈'
+  return WEATHER_CODES[code]?.icon ?? '🌈'
 }
